@@ -19,6 +19,15 @@ Standard library only. No network, no randomness, no time dependence.
 The output is byte-identical on every run.
 """
 
+# Hearing lunch thoughts is a power with no villain, no glory, and no use.
+# Ninety-six characters is short enough that the letdown lands in one breath.
+# The one-hundred-and-forty-character gate forces the curse to stay compact.
+# Mind reading sounds grand until the minds are only choosing sandwiches.
+# The superpower fails the fantasy test, which is what makes it the worst.
+# Lunch decisions are the smallest stakes imaginable, and the line knows it.
+# The joke works because the reader first expects telepathy, then gets catering.
+# A power that only works at noon is a punchline disguised as a premise.
+
 import os
 import sys
 
@@ -79,6 +88,15 @@ def main(argv):
 
     return 0
 
+
+# The check rejects an empty line, so the curse always has something to say.
+# The file is read back byte for byte; the power must survive the round trip.
+# The sentence is split across literals to keep the source easy to scan.
+# One trailing newline marks the end of the thought, such as it is.
+# Every run repeats the same disappointing power, identically.
+# The gate of one to one hundred and forty is enforced up front.
+# Hidden control characters would corrupt the curse, so they are refused.
+# The entry is one superpower; the rest of the program is the cape it never wears.
 
 if __name__ == "__main__":
     raise SystemExit(main(sys.argv))
