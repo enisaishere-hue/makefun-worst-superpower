@@ -27,6 +27,8 @@ LINE = (
     "deciding what to order for lunch."
 )
 
+# Verified by running main.py: entry.txt holds this 96-character line
+# plus one trailing newline (97 bytes), inside the bounty gate of 1..140.
 MAX_CHARS = 140
 
 
